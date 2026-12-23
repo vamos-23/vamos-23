@@ -8,6 +8,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Turning+ideas+into+mobile+experiences+🚀;React+Native+%7C+Flutter+%7C+Full-Stack;Designing+systems%2C+not+just+features;Exploring+AI+%26+integrating+it+into+apps+🤖;IdeaPilot+💡+%7C+DocuSync+📄+—+in+progress;Scalable+backends+%7C+Clean+architecture;Mobile-first.+Always.)](https://git.io/typing-svg)
 
+<a href="https://adrij-samanta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-adrij--samanta.vercel.app-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+<a href="https://adrij-samanta.vercel.app">🌐 View my portfolio → adrij-samanta.vercel.app</a>
+
 </div>
 
 ---
@@ -83,8 +87,9 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrijsamanta/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-adrij--samanta.vercel.app-FF6B35.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://adrij-samanta.vercel.app)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/adrij.io)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adrijsamanta3@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836.svg?style=flat-square&logo=gmail&logoColor=white)](mailto:adrijsamanta3@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/vamos-23)
 
 </div>
